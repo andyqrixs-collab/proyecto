@@ -1,0 +1,87 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background-color: #eef1ff;
+  color: #141414;
+}
+
+h1 {
+  font-size: 42px;
+  color: #6c00ff;
+  text-align: center;
+}
+
+h2 {
+  font-size: 32px;
+  color: #ff006e;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+h3 {
+  color: #0090ff;
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+p {
+  line-height: 1.6;
+  font-size: 17px;
+}
+
+section {
+  padding: 50px 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+button, .boton {
+  background-color: #ff006e;
+  color: white;
+  border: none;
+  padding: 13px 28px;
+  border-radius: 12px;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover, .boton:hover {
+  background-color: #6c00ff;
+}
+
+.tarjeta {
+  background-color: white;
+  padding: 22px;
+  border-radius: 16px;
+  box-shadow: 0 5px 12px rgba(0,0,0,0.1);
+  border-top: 6px solid #0090ff;
+}
+
+.tarjeta:nth-child(2) {
+  border-top-color: #ff006e;
+}
+
+.tarjeta:nth-child(3) {
+  border-top-color: #ff9f00;
+}
+
+.tarjeta:nth-child(4) {
+  border-top-color: #00c853;
+}
+
+img {
+  max-width: 100%;
+  border-radius: 12px;
+}
+
+a {
+  color: #0090ff;
+  font-weight: bold;
+  text-decoration: none;
+}
