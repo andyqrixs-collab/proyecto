@@ -1,0 +1,34 @@
+import Header from './components/Header.jsx'
+import Navbar from './components/Navbar.jsx'
+import Inicio from './components/Inicio.jsx'
+import SobreNosotros from './components/SobreNosotros.jsx'
+import MisionVision from './components/MisionVision.jsx'
+import Productos from './components/Productos.jsx'
+import Clientes from './components/Clientes.jsx'
+import Galeria from './components/Galeria.jsx'
+import Testimonios from './components/Testimonios.jsx'
+import Contacto from './components/Contacto.jsx'
+import RedesSociales from './components/RedesSociales.jsx'
+import Footer from './components/Footer.jsx'
+import './App.css'
+
+function App() {
+  return (
+    <>
+      <Header />
+      <Navbar />
+      <Inicio />
+      <SobreNosotros />
+      <MisionVision />
+      <Productos />
+      <Clientes />
+      <Galeria />
+      <Testimonios />
+      <Contacto />
+      <RedesSociales />
+      <Footer />
+    </>
+  )
+}
+
+export default App
