@@ -1,104 +1,124 @@
-/* --- FONDO --- */
-body {
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@600;800&display=swap');
+
+* {
   margin: 0;
-  font-family: 'Arial', sans-serif;
-  background: linear-gradient(180deg, #fff6e5, #e8f8ff, #f3e8ff);
-  color: #333;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', Arial, sans-serif;
 }
 
-/* --- INICIO --- */
-header {
-  background: linear-gradient(90deg, #ff6b9d, #a55eea, #45aaf2);
+body {
+  background: linear-gradient(180deg, #c4b5fd, #f0abfc, #fda4af, #fde68a);
+  min-height: 100vh;
+}
+
+/* BARRA MAGICA */
+nav {
+  background-color: rgba(255,255,255,0.9);
+  padding: 14px;
+  position: sticky;
+  top: 0;
+  box-shadow: 0 5px 25px rgba(192, 132, 252, 0.4);
+  z-index: 100;
+  backdrop-filter: blur(8px);
+}
+
+nav ul {
+  max-width: 950px;
+  margin: 0 auto;
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+nav ul li a {
+  text-decoration: none;
+  font-weight: 800;
+  font-size: 14px;
+  padding: 9px 16px;
+  border-radius: 50px;
+  display: block;
+  color: #6d28d9;
+  background-color: #fdf4ff;
+  border: 2px solid #e9d5ff;
+}
+
+nav ul li a:hover {
+  background: linear-gradient(90deg, #ff5da2, #a855f7);
   color: white;
+  border-color: white;
+  box-shadow: 0 0 15px #ff5da2;
+}
+
+/* TODO CENTRADO */
+header, section, footer {
+  max-width: 950px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+header {
+  background: linear-gradient(135deg, #ffffff, #e9d5ff);
+  margin-top: 25px;
+  padding: 48px 25px;
+  border-radius: 35px;
   text-align: center;
-  padding: 50px 20px;
-  border-radius: 0 0 40px 40px;
-  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+  border: 3px solid white;
+  box-shadow: 0 0 30px #f0abfc, 0 12px 30px rgba(0,0,0,0.10);
+}
+
+header::before {
+  content: "✨ 🦋 ✨";
+  font-size: 28px;
+  display: block;
+  margin-bottom: 10px;
 }
 
 header h1 {
-  margin: 0;
   font-size: 48px;
-  text-shadow: 2px 2px 0px rgba(0,0,0,0.2);
+  font-weight: 800;
+  color: #4c1d95;
+  line-height: 1.1;
+}
+
+header h1 span {
+  background: linear-gradient(90deg, #ff00a8, #7c3aed, #06b6d4);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: none;
 }
 
 header p {
-  font-size: 18px;
+  margin-top: 12px;
+  font-size: 17px;
+  color: #6b7280;
 }
 
-header a {
-  display: inline-block;
-  margin-top: 15px;
-  background-color: white;
-  color: #a55eea;
-  padding: 12px 25px;
-  border-radius: 30px;
-  text-decoration: none;
-  font-weight: bold;
-  font-size: 16px;
-  box-shadow: 0 5px 10px rgba(0,0,0,0.2);
-}
-
-/* --- SECCIONES --- */
+/* CAJITAS DE FANTASIA */
 section {
-  background-color: white;
-  margin: 25px 20px;
-  padding: 25px;
-  border-radius: 30px;
-  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  margin-top: 18px;
+  padding: 30px 25px;
+  border-radius: 35px;
   text-align: center;
-  border: 3px solid #ffeaa7;
+  border: 3px solid white;
+  box-shadow: 0 0 25px rgba(255,255,255,0.8), 0 10px 25px rgba(0,0,0,0.08);
 }
+
+section:nth-of-type(1) { background: linear-gradient(135deg, #ffd6e8, #fff1f2); }
+section:nth-of-type(2) { background: linear-gradient(135deg, #d8f8e1, #ecfeff); }
+section:nth-of-type(3) { background: linear-gradient(135deg, #fff2c2, #fef9c3); }
+section:nth-of-type(4) { background: linear-gradient(135deg, #d9e8ff, #e0e7ff); }
+section:nth-of-type(5) { background: linear-gradient(135deg, #ead6ff, #fae8ff); }
 
 section h2 {
-  color: #a55eea;
-  font-size: 28px;
-  margin-top: 0;
+  font-size: 26px;
+  font-weight: 800;
+  color: #4c1d95;
+  margin-bottom: 10px;
 }
 
-/* --- SERVICIOS --- */
-#servicios p {
-  display: inline-block;
-  background: linear-gradient(135deg, #ffecd2, #fcb69f);
-  padding: 12px 18px;
-  margin: 6px;
-  border-radius: 20px;
-  font-weight: bold;
-  color: #6c3483;
-}
-
-/* --- PRECIOS --- */
-#precios p {
-  background-color: #e8f8ff;
-  padding: 12px;
-  border-radius: 15px;
-  font-weight: bold;
-  border-left: 6px solid #45aaf2;
-}
-
-/* --- REDES --- */
-#redes-sociales a {
-  display: inline-block;
-  padding: 12px 18px;
-  margin: 6px;
-  border-radius: 30px;
-  text-decoration: none;
-  font-weight: bold;
-  color: white;
-  box-shadow: 0 5px 10px rgba(0,0,0,0.15);
-}
-
-#redes-sociales a:nth-child(1) { background-color: #3b5998; }
-#redes-sociales a:nth-child(2) { background: linear-gradient(45deg, #feda75, #d62976); }
-#redes-sociales a:nth-child(3) { background-color: #25D366; }
-#redes-sociales a:nth-child(4) { background-color: #000; }
-
-/* --- FOOTER --- */
-footer {
-  background: linear-gradient(90deg, #a55eea, #ff6b9d);
-  color: white;
-  text-align: center;
-  padding: 20px;
-  border-radius: 30px 30px 0 0;
-  font-weight: bold;
+section h2::before {
+  content: "🌸 ";
 }
