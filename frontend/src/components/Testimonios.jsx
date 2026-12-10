@@ -1,6 +1,6 @@
 
 import React from 'react'
-import './Testimonios.css'
+
 
 const testimonios = [
   {
