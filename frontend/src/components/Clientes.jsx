@@ -6,7 +6,7 @@ function Clientes() {
       <p>⭐ Estudiantes</p>
       <p>⭐ Maestros</p>
       <p>⭐ Vecinos de Los Reyes</p>
-      <button>Ser Cliente</button>
+      <button>Ser Clientes</button>
     </section>
   )
 }
