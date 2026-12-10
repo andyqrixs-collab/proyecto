@@ -25,26 +25,30 @@ function Footer() {
 
         <div className="footer-contacto">
           <h3>Contáctanos</h3>
-
           <p>📱 55 7285 3345</p>
 
-          <a
-            href="https://wa.me/525572853345"
-            target="_blank"
-            rel="noreferrer"
-          >
+          <a href="https://wa.me/525572853345"
+             target="_blank" rel="noreferrer">
             WhatsApp
           </a>
 
-          <a
-            href="https://www.facebook.com/share/1Z8szqyxdX/"
-            target="_blank"
-            rel="noreferrer"
-          >
+          <a href="https://www.facebook.com/share/1Z8szqyxdX/"
+             target="_blank" rel="noreferrer">
             Facebook
           </a>
         </div>
 
+      </div>
+
+      <div className="footer-integrantes">
+        <h3>Desarrollado por</h3>
+
+        <div className="footer-nombres">
+          <p>Italia Valentina Perez Mejia</p>
+          <p>Nadia Nahomi Ibañez Solis</p>
+          <p>Vanessa Linette Mares Roldan</p>
+          <p>Lya Espinoza Acosta</p>
+        </div>
       </div>
 
       <div className="footer-bottom">
@@ -52,10 +56,7 @@ function Footer() {
           © {new Date().getFullYear()} Ciber Nelly.
           Todos los derechos reservados.
         </p>
-
-        <p>
-          Sitio web informativo.
-        </p>
+        <p>Sitio web informativo.</p>
       </div>
 
     </footer>
