@@ -10,7 +10,7 @@ import Galeria from './components/Galeria.jsx'
 import Testimonios from './components/Testimonios.jsx'
 import Contacto from './components/Contacto.jsx'
 import RedesSociales from './components/RedesSociales.jsx'
-import AvisoPrivacidad from './components/AvisoPrivacidad.jsx'
+import AvisodePrivacidad from './components/AvisoDePrivacidad.jsx'
 import Footer from './components/Footer.jsx'
 import './App.css'
 
@@ -29,7 +29,7 @@ function App() {
       <Testimonios />
       <Contacto />
       <RedesSociales />
-      <AvisoPrivacidad />
+      <AvisodePrivacidad />
       <Footer />
     </>
   )
