@@ -122,3 +122,60 @@ section h2 {
 section h2::before {
   content: "🌸 ";
 }
+.tabla-precios {
+  width: 100%;
+  margin: 20px auto 0 auto;
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: 25px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(168, 85, 247, 0.35);
+  text-align: left;
+}
+
+.tabla-precios thead th {
+  background: linear-gradient(90deg, #ff00a8, #7c3aed, #06b6d4);
+  color: white;
+  padding: 15px;
+  font-size: 17px;
+  text-align: center;
+  border: none;
+}
+
+.tabla-precios tbody tr:nth-child(1) { background-color: #e98bb4; }
+.tabla-precios tbody tr:nth-child(2) { background-color: #8af6a9; }
+.tabla-precios tbody tr:nth-child(3) { background-color: #f9e28e; }
+.tabla-precios tbody tr:nth-child(4) { background-color: #a5c7fa; }
+.tabla-precios tbody tr:nth-child(5) { background-color: #b89ad8; }
+.tabla-precios tbody tr:nth-child(6) { background-color: #e26f35; }
+.tabla-precios tbody tr:nth-child(7) { background-color: #55dde9; }
+.tabla-precios tbody tr:nth-child(8) { background-color: #fecdd3; }
+
+.tabla-precios td {
+  padding: 14px;
+  font-size: 15px;
+  color: #3f3f46;
+  vertical-align: top;
+  border-bottom: 2px solid white;
+}
+
+.tabla-precios td:first-child {
+  font-weight: 800;
+  color: #4c1d95;
+}
+
+.tabla-precios td:last-child {
+  text-align: center;
+  font-weight: 800;
+  color: #be185d;
+  line-height: 1.65;
+  white-space: nowrap;
+  background-color: rgba(255,255,255,0.55);
+}
+
+.tabla-precios ul {
+  list-style-position: inside;
+  line-height: 1.65;
+  margin: 0;
+  padding: 0;
+}

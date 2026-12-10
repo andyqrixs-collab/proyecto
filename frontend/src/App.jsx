@@ -5,6 +5,7 @@ import Ubicacion from './components/Ubicacion.jsx'
 import SobreNosotros from './components/SobreNosotros.jsx'
 import MisionVision from './components/MisionVision.jsx'
 import Productos from './components/Productos.jsx'
+import Precios from './components/Precios'
 import Clientes from './components/Clientes.jsx'
 import Galeria from './components/Galeria.jsx'
 import Testimonios from './components/Testimonios.jsx'
@@ -24,6 +25,7 @@ function App() {
       <SobreNosotros />
       <MisionVision />
       <Productos />
+      <Precios/>
       <Clientes />
       <Galeria />
       <Testimonios />
