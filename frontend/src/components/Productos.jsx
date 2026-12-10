@@ -1,4 +1,4 @@
-
+import './Productos.css'
 import React from "react";
 
 const productos = [
